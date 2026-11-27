@@ -1,0 +1,11 @@
+Site  Bella Beleza
+
+O Bella Beleza será uma aplicação web desenvolvida para auxiliar no agendamento e gerenciamento de serviços de um salão de beleza. A proposta do projeto é proporcionar uma interface simples, intuitiva e agradável, permitindo que os clientes conheçam os serviços oferecidos pelo estabelecimento e realizem seus agendamentos de forma organizada através de um formulário.
+
+A aplicação contará com uma página principal, apresentando informações sobre o salão, seus principais serviços, imagens, formas de contato e opções de navegação.
+
+Também serão desenvolvidas páginas destinadas ao cadastro e login dos usuários, além de uma página específica para o agendamento de serviços, na qual o usuário poderá informar seus dados, escolher o procedimento desejado, a data e o horário.
+
+O sistema também contará com uma área administrativa, acessível por meio da opção “Admin” no menu principal. Nessa área, o administrador poderá cadastrar usuários informando nome e e-mail, visualizar os usuários cadastrados e realizar operações de pesquisa, exclusão individual e exclusão de todos os registros.
+
+O objetivo principal é desenvolver uma aplicação inicial para gerenciamento de um salão de beleza, com uma interface web agradável com funcionalidades de cadastro, consulta, pesquisa, exclusão e armazenamento local de dados.
